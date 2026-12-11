@@ -3,6 +3,9 @@
   "owner": {
     "name": "Lorhard"
   },
+  "metadata": {
+    "description": "Lorhard's open-source Claude skills: structured thinking frameworks for product, investing, and formal documents."
+  },
   "plugins": [
     {
       "name": "lorkindoc",
@@ -29,8 +32,8 @@
     },
     {
       "name": "snowball",
-      "description": "Warren Buffett's decision operating system for consequential choices — investing, moats, valuation, governance, macro, life philosophy. Opinionated single-framework by design; pair with others for early-stage tech bets.",
-      "version": "2026.12.10",
+      "description": "Warren Buffett's decision operating system for consequential choices — investing, moats, valuation, governance, macro, life philosophy. Opinionated single-framework by design; pair with others for early-stage tech bets. Not professional financial advice.",
+      "version": "2026.12.11",
       "author": {
         "name": "Lorhard"
       },
@@ -48,21 +51,21 @@
       "source": "./plugins/snowball"
     },
     {
-      "name": "ycofficehour",
-      "description": "YC Office Hours: structured product thinking for new ideas, directions, and 'is this worth building' questions. Research-first, not output-first.",
-      "version": "2026.07.17",
+      "name": "startupofficehour",
+      "description": "Startup Office Hours: structured product thinking for new ideas, directions, and 'is this worth building' questions. Research-first, not output-first.",
+      "version": "2026.12.11",
       "author": {
         "name": "Lorhard"
       },
       "keywords": [
-        "yc",
+        "founder",
         "product",
         "validation",
         "startup",
         "office-hours"
       ],
       "license": "MIT",
-      "source": "./plugins/ycofficehour"
+      "source": "./plugins/startupofficehour"
     }
   ]
 }

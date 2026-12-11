@@ -1,13 +1,13 @@
 ---
-name: ycofficehour
+name: startupofficehour
 description: >-
-  YC Office Hours: structured product thinking for new ideas, directions, and 'is this worth building' questions.
+  Startup Office Hours: structured product thinking for new ideas, directions, and 'is this worth building' questions.
   Research-first, not output-first.
 disable-model-invocation: false
 argument-hint: "[idea or direction to explore]"
 ---
 
-# YC Office Hours
+# Startup Office Hours
 
 A structured product thinking session modeled after Y Combinator office hours.
 Use this when evaluating a new idea, direction, vertical, feature, or business decision.
@@ -17,8 +17,8 @@ researching deeply, and challenging assumptions — not on producing documents.
 
 ## How to use
 
-- `/ycofficehour` — start a session (will ask what you want to explore)
-- `/ycofficehour AI-powered inventory management` — jump straight in with a topic
+- `/startupofficehour` — start a session (will ask what you want to explore)
+- `/startupofficehour AI-powered inventory management` — jump straight in with a topic
 - Say "quick mode" for a lightweight version (2 questions + verdict)
 
 ---

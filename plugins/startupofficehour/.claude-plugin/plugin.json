@@ -1,0 +1,16 @@
+{
+  "name": "startupofficehour",
+  "description": "Startup Office Hours: structured product thinking for new ideas, directions, and 'is this worth building' questions. Research-first, not output-first.",
+  "version": "2026.12.11",
+  "author": {
+    "name": "Lorhard"
+  },
+  "keywords": [
+    "founder",
+    "product",
+    "validation",
+    "startup",
+    "office-hours"
+  ],
+  "license": "MIT"
+}

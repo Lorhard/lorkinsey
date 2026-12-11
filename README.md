@@ -12,13 +12,13 @@ Lorkinsey packages the structured thinking frameworks we use day-to-day at Lorha
 
 Lorhard's in-house design system for formal, long-form HTML documents — contracts, consulting reports, research, sector notes, equity research, and any deliverable that must print or export to PDF cleanly. Opinionated single-template across three scenarios: contracts, named-client reports, general reports.
 
-### `snowball` (v2026.12.10)
+### `snowball` (v2026.12.11)
 
-Warren Buffett's decision operating system for consequential choices — investing, moats, valuation, governance, macro, life philosophy. Opinionated single-framework by design; pair with others for early-stage tech bets.
+Warren Buffett's decision operating system for consequential choices — investing, moats, valuation, governance, macro, life philosophy. Opinionated single-framework by design; pair with others for early-stage tech bets. Not professional financial advice.
 
-### `ycofficehour` (v2026.07.17)
+### `startupofficehour` (v2026.12.11)
 
-YC Office Hours: structured product thinking for new ideas, directions, and 'is this worth building' questions. Research-first, not output-first.
+Startup Office Hours: structured product thinking for new ideas, directions, and 'is this worth building' questions. Research-first, not output-first.
 
 ## Install
 
@@ -31,7 +31,7 @@ Pick whichever method matches your setup — all four give you the same skills.
 /plugin install <plugin-name>@lorkinsey
 ```
 
-Replace `<plugin-name>` with any skill from the list above (e.g. `snowball`, `ycofficehour`). To install all of them, run `/plugin install` once per skill.
+Replace `<plugin-name>` with any skill from the list above (e.g. `snowball`, `startupofficehour`). To install all of them, run `/plugin install` once per skill.
 
 ### B. Claude CoWork (Desktop)
 
@@ -48,7 +48,7 @@ git clone --depth 1 https://github.com/Lorhard/lorkinsey.git /tmp/lorkinsey && c
 Or install a single skill into the current project (team-shareable when committed):
 
 ```bash
-# replace <skill-name> with e.g. snowball, ycofficehour
+# replace <skill-name> with e.g. snowball, startupofficehour
 git clone --depth 1 https://github.com/Lorhard/lorkinsey.git /tmp/lorkinsey && cp -r /tmp/lorkinsey/plugins/<skill-name>/skills/<skill-name> .claude/skills/ && rm -rf /tmp/lorkinsey
 ```
 
@@ -60,7 +60,7 @@ Codex exposes any markdown file under `~/.codex/prompts/` as a slash command (`/
 git clone --depth 1 https://github.com/Lorhard/lorkinsey.git /tmp/lorkinsey && mkdir -p ~/.codex/prompts && for d in /tmp/lorkinsey/plugins/*/skills/*/; do name=$(basename "$d"); cp "$d/SKILL.md" ~/.codex/prompts/"$name".md; done && rm -rf /tmp/lorkinsey
 ```
 
-After install, invoke explicitly — e.g. `/snowball`, `/ycofficehour`. Note: Codex has no auto-trigger mechanism, so skills only activate when called by name (unlike Claude Code, where the frontmatter routes questions automatically).
+After install, invoke explicitly — e.g. `/snowball`, `/startupofficehour`. Note: Codex has no auto-trigger mechanism, so skills only activate when called by name (unlike Claude Code, where the frontmatter routes questions automatically).
 
 ## Usage
 
@@ -79,7 +79,7 @@ Examples that route to `snowball`:
 - *"Should I hold or sell my position in X?"*
 - *"I'm thinking about a career change — how do I decide if it's worth it?"* (life-philosophy layer)
 
-Examples that route to `ycofficehour`:
+Examples that route to `startupofficehour`:
 
 - *"Is this startup idea worth building?"*
 - *"We're thinking about adding [feature] — should we?"*
@@ -94,7 +94,7 @@ When you want to force a specific framework — or make the choice visible in yo
 ```bash
 /lorkindoc
 /snowball
-/ycofficehour
+/startupofficehour
 ```
 
 Most skills accept a free-form argument (a topic, decision, or question to stress-test). For example:
@@ -102,7 +102,7 @@ Most skills accept a free-form argument (a topic, decision, or question to stres
 ```bash
 /snowball should I hold Nvidia for the next 5 years?
 /snowball evaluate this M&A deal: [paste details]
-/ycofficehour AI-powered inventory management for SMB restaurants
+/startupofficehour AI-powered inventory management for SMB restaurants
 ```
 
 See each skill's `SKILL.md` for its full scope, trigger conditions, and argument hint.
@@ -124,9 +124,15 @@ We're actively developing more skills across product strategy, UI/UX design crit
 ## Acknowledgments
 
 - [Warren Buffett](https://en.wikipedia.org/wiki/Warren_Buffett) & [Charlie Munger](https://en.wikipedia.org/wiki/Charlie_Munger) — the `snowball` skill distills their ~70-year body of work into a decision operating system
-- [Garry Tan](https://github.com/garrytan) — the `ycofficehour` skill is directly inspired by his [office-hours skill](https://github.com/garrytan/gstack/blob/main/office-hours/SKILL.md)
+- [Garry Tan](https://github.com/garrytan) — the `startupofficehour` skill is directly inspired by his [office-hours skill](https://github.com/garrytan/gstack/blob/main/office-hours/SKILL.md)
 - [Y Combinator](https://www.ycombinator.com/) — for the founder-first thinking framework that shapes how we evaluate ideas
 - [McKinsey & Company](https://www.mckinsey.com/) — for the structured, hypothesis-driven problem-solving methodology
+
+## Disclaimer
+
+Lorkinsey skills produce educational and analytical output, not professional advice.
+
+**`snowball` is not professional financial advice.** It applies Warren Buffett's publicly stated framework to the question you ask; it does not know your full financial situation, goals, or risk tolerance. Nothing it produces is a recommendation to buy, sell, or hold any security or to make any other financial decision. Consider your own circumstances and consult a licensed financial adviser before acting.
 
 ## Privacy Policy
 

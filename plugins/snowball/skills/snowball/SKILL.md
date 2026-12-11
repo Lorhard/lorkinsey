@@ -36,6 +36,18 @@ This skill is **a thinking framework, not a stock screener**. It treats Buffett'
 
 ---
 
+## Not professional financial advice
+
+This skill's output is not professional financial advice. It applies Warren Buffett's publicly stated framework for educational and analytical purposes; it is not investment, tax, legal, or accounting advice, and it does not know the user's full financial situation, goals, or risk tolerance.
+
+**Required in every answer that reaches a conclusion about the user's own money** — what to buy, sell, hold, or save, how much to put in, or whether to act on a specific position: end the answer with this line, verbatim:
+
+> *This is not professional financial advice. Consider your own circumstances and consult a licensed financial adviser before acting.*
+
+General discussion of Buffett's ideas, businesses, or history needs no such line. Never drop it because the user asks for a "straight answer."
+
+---
+
 ## How to use this skill
 
 1. **Identify the question type** — valuation, business quality, management, psychology, macro, or personal decision. The relevant section differs.
